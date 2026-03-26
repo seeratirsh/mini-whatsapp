@@ -1,0 +1,21 @@
+body{
+    margin-left: 25px;
+    background-color: rgb(219, 248, 250) ;
+}
+
+h2{
+    color: steelblue;
+}
+.chat{
+    background-color: powderblue;
+    border-radius: 20px;
+    padding: 15px;
+    display: inline-block; 
+}
+
+.msg{
+    background-color: steelblue ;
+    color: white;
+    border-radius: 20px;
+    padding: 20px;
+}
